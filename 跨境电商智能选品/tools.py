@@ -151,6 +151,7 @@ def analyze_competitors(keyword: str, limit: int) -> str:
         keyword: 产品搜索关键词（英文为主）
         limit: 返回的竞品数量（建议 3-10）
     """
+    limit = int(limit)
     keyword_lower = keyword.lower()
 
     # 模糊匹配关键词
