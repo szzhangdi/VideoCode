@@ -1,0 +1,11 @@
+[project]
+name = "跨境电商智能选品"
+version = "0.1.0"
+description = "基于 ReAct Agent 的亚马逊跨境电商智能选品系统"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.2.1",
+    "openai>=1.91.0",
+    "python-dotenv>=1.1.1",
+]
